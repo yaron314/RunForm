@@ -1,0 +1,8 @@
+metric_key,label,value,unit,confidence,definition,interpretation
+cadence_spm,Cadence,132.23173817584487,spm,medium,Detected running steps per minute during the active scoring segment.,Turnover looks slightly low for running.
+step_interval_cv_pct,Rhythm variability,16.104177318843355,%,medium,Coefficient of variation of time between consecutive detected steps.,Rhythm is relatively uneven.
+impact_cv_pct,Landing variability,33.331747343747296,%,medium,Variation in normalized landing-impact proxy from one detected step to the next.,Landings vary a lot from step to step.
+gyro_motion_std,Rotational instability,2.367837221057504,,medium,Variation in gyroscope magnitude during the active running segment.,Foot motion looks moderately stable.
+fatigue_drift_score,Fatigue drift score,54.26856991717979,/100,medium,How much consistency worsens from the start of the run to the end.,There are notable signs of late-run breakdown.
+stride_length_m,Estimated stride length,1.0909908134721213,m,low,GPS distance divided by detected steps in the active scoring segment.,"Use mainly for comparing similar runs, not as exact biomechanics."
+form_score,Form score,18.205778967907325,/100,medium,"Composite consistency score built from rhythm, landing consistency, smoothness, and control proxies.",Overall run shows meaningful inconsistency.

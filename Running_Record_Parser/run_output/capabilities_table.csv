@@ -1,0 +1,12 @@
+category,item,confidence
+can_infer,Cadence,medium
+can_infer,Step timing consistency,medium
+can_infer,Landing consistency proxy,medium
+can_infer,Rotational stability trend,medium
+can_infer,Fatigue-related consistency drift,medium
+can_infer,Distance and pace from GPS,medium
+cannot_infer_yet,True left-right asymmetry,low
+cannot_infer_yet,Exact ground contact time,low
+cannot_infer_yet,Exact pronation,low
+cannot_infer_yet,True impact force in Newtons,low
+cannot_infer_yet,Actual injury diagnosis,low
